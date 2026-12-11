@@ -5,13 +5,7 @@ A responsive landing page built with **HTML5** and **CSS3** from a Figma design 
 ## Preview
  
 Open `index.html` in a browser (or use the VS Code *Live Server* extension).
- 
-> Add your screenshots to a `screenshots/` folder and list them here:
->
-> - `screenshots/desktop.png`
-> - `screenshots/tablet.png`
-> - `screenshots/mobile.png`
-> - `screenshots/w3c-validation.png`
+[ live link](https://natalish01.github.io/html-final-exam/)
  
 ## Sections
  
