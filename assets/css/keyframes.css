@@ -1,0 +1,91 @@
+
+/* fade in + slide up (page-load entrance) */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(32px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* simple fade in */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+
+/* slide in from the left / right */
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-48px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(48px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* gentle up-and-down floating (hero illustration) */
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50%      { transform: translateY(-14px); }
+}
+
+/* pulse (active slider dot) */
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(76, 175, 79, 0.5);
+    }
+    50% {
+        transform: scale(1.25);
+        box-shadow: 0 0 0 6px rgba(76, 175, 79, 0);
+    }
+}
+
+/* scale pop (buttons, cards) */
+@keyframes popIn {
+    0%   { opacity: 0; transform: scale(0.85); }
+    70%  { transform: scale(1.04); }
+    100% { opacity: 1; transform: scale(1); }
+}
+
+/* ---------- animation utility classes ---------- */
+
+.anim-fade-in     { animation: fadeIn 0.8s ease-out both; }
+.anim-fade-up     { animation: fadeInUp 0.8s ease-out both; }
+.anim-slide-left  { animation: slideInLeft 0.8s ease-out both; }
+.anim-slide-right { animation: slideInRight 0.8s ease-out both; }
+.anim-float       { animation: float 4s ease-in-out infinite; }
+.anim-pulse       { animation: pulse 2s ease-in-out infinite; }
+.anim-pop         { animation: popIn 0.6s ease-out both; }
+
+/* delays, so several elements can enter one after another */
+.delay-1 { animation-delay: 0.15s; }
+.delay-2 { animation-delay: 0.3s; }
+.delay-3 { animation-delay: 0.45s; }
+
+/* ---------- respect users who turn motion off ---------- */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}

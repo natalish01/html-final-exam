@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- 1. რეგისტრაციის ფორმა -->
+  <h2>რეგისტრაციის ფორმა</h2>
+  <form action="#" method="post">
+
+    <fieldset>
+      <legend>პირადი ინფორმაცია</legend>
+      <p>
+        <label for="name">სახელი:</label>
+        <input type="text" id="name" name="name" placeholder="შეიყვანეთ სახელი">
+      </p>
+      <p>
+        <label for="email">ელ-ფოსტა:</label>
+        <input type="email" id="email" name="email" placeholder="example@gmail.com">
+      </p>
+      <p>
+        <label for="password">პაროლი:</label>
+        <input type="password" id="password" name="password">
+      </p>
+      <p>
+        <label for="age">ასაკი:</label>
+        <input type="number" id="age" name="age" min="1" max="120">
+      </p>
+      <p>
+        <label for="birthdate">დაბადების თარიღი:</label>
+        <input type="date" id="birthdate" name="birthdate">
+      </p>
+    </fieldset>
+
+    <fieldset>
+      <legend>სქესი</legend>
+      <label for="male">მამაკაცი:</label>
+      <input type="radio" id="male" name="gender" value="male">
+      <label for="female">ქალი:</label>
+      <input type="radio" id="female" name="gender" value="female">
+    </fieldset>
+
+    <fieldset>
+      <legend>ინტერესები</legend>
+      <label for="html">HTML:</label>
+      <input type="checkbox" id="html" name="interests" value="html">
+      <label for="css">CSS:</label>
+      <input type="checkbox" id="css" name="interests" value="css">
+      <label for="js">JavaScript:</label>
+      <input type="checkbox" id="js" name="interests" value="js">
+    </fieldset>
+
+    <fieldset>
+      <legend>აირჩიეთ კურსი</legend>
+      <label for="course">კურსი:</label>
+      <select id="course" name="course">
+        <option value="">-- აირჩიეთ --</option>
+        <option value="frontend">Front-End</option>
+        <option value="backend">Back-End</option>
+        <option value="design">UI/UX დიზაინი</option>
+      </select>
+    </fieldset>
+
+    <fieldset>
+      <legend>დამატებითი ინფორმაცია</legend>
+      <p>
+        <label for="message">შეტყობინება:</label><br>
+        <textarea id="message" name="message" rows="4" cols="30" placeholder="დაწერეთ აქ..."></textarea>
+      </p>
+      <p>
+        <label for="file">აირჩიეთ ფაილი:</label>
+        <input type="file" id="file" name="file">
+      </p>
+    </fieldset>
+
+    <fieldset>
+      <legend>დადასტურება</legend>
+      <label for="agree">ვეთანხმები წესებს:</label>
+      <input type="checkbox" id="agree" name="agree" required>
+    </fieldset>
+
+    <p>
+      <button type="submit">გაგზავნა</button>
+      <button type="reset">გასუფთავება</button>
+    </p>
+  </form>
+
+  <!-- 2. YouTube ვიდეო -->
+  <h2>YouTube ვიდეო</h2>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/SAtiBI_mrt4?si=5VB5xQVVLzI3SMyD"
+    title="YouTube video player" frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+</iframe>
+
+  <!-- 3. ცხრილი -->
+  <h2>ცხრილი</h2>
+  <table border="1">
+    <caption>SkillWill-ის სტუდენტები</caption>
+    <thead>
+      <tr>
+        <th rowspan="2">N</th>
+        <th rowspan="2">სახელი</th>
+        <th colspan="3">შეფასებები</th>
+        <th rowspan="2">საშუალო ქულა</th>
+      </tr>
+      <tr>
+        <th>HTML</th>
+        <th>English</th>
+        <th>GIT</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>1</td>
+        <td>ნატალი</td>
+        <td>85</td>
+        <td>90</td>
+        <td>88</td>
+        <td>87.6</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>დავითი</td>
+        <td>92</td>
+        <td>95</td>
+        <td>93</td>
+        <td>93.3</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>ირაკლი</td>
+        <td>70</td>
+        <td>75</td>
+        <td>72</td>
+        <td>72.3</td>
+      </tr>
+    </tbody>
+    <tfoot>
+      <tr>
+        <td colspan="5">საშუალო ჯგუფის ქულა</td>
+        <td>84.4</td>
+      </tr>
+    </tfoot>
+  </table>
+
+  <!-- 4. ვიდეო ყველა კონტროლით -->
+  <h2>ვიდეო</h2>
+  <video width="560" controls>
+    <source src="video.mp4" type="video/mp4">
+  </video>
+
+  <!-- 5. აუდიო -->
+  <h2>აუდიო</h2>
+  <audio controls>
+    <source src="audio.mp3" type="audio/mpeg">
+  </audio>
+</body>
+</html>

@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/reset.css">
+    <link rel="stylesheet" href="assets/css/keyframes.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header class="d-flex f-space-between a-center">
+        <div class="header__inner d-flex f-space-between a-center">
+            <a href="#home" class="logo">
+                <img src="assets/images/logo.png" alt="Nexcent logo">
+            </a>
+    
+            <nav class="nav" aria-label="Main navigation">
+                <ul class="nav__list">
+                    <li><a class="nav__link nav__link--active body-3" href="#home">Home</a></li>
+                    <li><a class="nav__link body-3" href="#service">Service</a></li>
+                    <li><a class="nav__link body-3" href="#feature">Feature</a></li>
+                    <li><a class="nav__link body-3" href="#product">Product</a></li>
+                    <li><a class="nav__link body-3" href="#testimonial">Testimonial</a></li>
+                    <li><a class="nav__link body-3" href="#faq">FAQ</a></li>
+                </ul>
+            </nav>
+    
+            <div class="auth">
+                <a href="#login" class="auth__login body-3">Login</a>
+                <a href="#signup" class="btn btn--sm body-3">Sign up</a>
+            </div>
+        </div>
+    </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="container hero__inner d-flex f-space-between a-center">
+        <div class="hero__text d-flex f-column anim-fade-up">
+          <h1 class="h1">
+            Lessons and insights
+            <span class="text-primary">from 8 years</span>
+          </h1>
+          <p class="hero__desc body-2">Where to grow your business as a photographer: site or social media?</p>
+          <a href="#register" class="btn body-3">Register</a>
+        </div>
+
+        <div class="hero__image anim-slide-right">
+          <img src="assets/images/Illustration.png" alt="Developer working on a laptop next to a large monitor with code">
+        </div>
+      </div>
+
+      <div class="hero__dots" aria-hidden="true">
+        <span class="dot dot--active anim-pulse"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+    </section>
+
+    <!-- OUR CLIENTS -->
+    <section class="clients" id="clients">
+      <div class="container">
+        <h2 class="h3 section-title">Our Clients</h2>
+        <p class="section-subtitle body-3">We have been working with some Fortune 500+ clients</p>
+
+        <ul class="clients__logos d-flex a-center f-space-between">
+          <li><img src="assets/images/icons/clients-1.svg" alt="Client logo 1"></li>
+          <li><img src="assets/images/icons/clients-2.svg" alt="Client logo 2"></li>
+          <li><img src="assets/images/icons/clients-3.svg" alt="Client logo 3"></li>
+          <li><img src="assets/images/icons/cliensts-4.svg" alt="Client logo 4"></li>
+          <li><img src="assets/images/icons/clients-5.svg" alt="Client logo 5"></li>
+          <li><img src="assets/images/icons/clients-6.svg" alt="Client logo 6"></li>
+          <li><img src="assets/images/icons/client-7.svg" alt="Client logo 7"></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- MANAGE YOUR COMMUNITY -->
+    <section class="community" id="service">
+      <div class="container">
+        <h2 class="h2 section-title">Manage your entire community <br> in a single system</h2>
+        <p class="section-subtitle body-2">Who is Nextcent suitable for?</p>
+
+        <div class="cards d-flex f-space-between a-center">
+          <article class="card">
+            <div class="card__icon">
+              <img src="assets/images/membership.png" alt="Membership icon">
+            </div>
+            <h3 class="h3 card__title">Membership Organisations</h3>
+            <p class="card__text body-3">Our membership management software provides full automation of membership renewals and payments</p>
+          </article>
+
+          <article class="card">
+            <div class="card__icon">
+              <img src="assets/images/Associations.png" alt="Associations icon">
+            </div>
+            <h3 class="h3 card__title">National Associations</h3>
+            <p class="card__text body-3">Our membership management software provides full automation of membership renewals and payments</p>
+          </article>
+
+          <article class="card">
+            <div class="card__icon">
+              <img src="assets/images/groups.png" alt="Groups icon">
+            </div>
+            <h3 class="h3 card__title">Clubs And Groups</h3>
+            <p class="card__text body-3">Our membership management software provides full automation of membership renewals and payments</p>
+          </article>
+        </div>
+      </div>
+    </section>
+      <!-- FEATURE 1 -->
+    <section class="feature" id="feature">
+      <div class="container feature__inner d-flex a-center">
+        <div class="feature__image">
+          <img src="assets/images/feature.png" alt="Two people next to a large login form illustration">
+        </div>
+
+        <div class="feature__text d-flex f-column">
+          <h2 class="h2">The unseen of spending three years at Pixelgrade</h2>
+          <p class="body-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit amet justo ipsum. Sed accumsan quam vitae est varius fringilla. Pellentesque placerat vestibulum lorem sed porta. Nullam mattis tristique felis sed condimentum. Nullam pulvinar sit amet risus pretium auctor. Etiam quis risus pretium, aliquam quam vitae, tempus sem. Donec elementum pulvinar odio.</p>
+          <a href="#learn-more" class="btn body-3">Learn More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats">
+      <div class="container stats__inner d-flex f-space-between a-center">
+        <div class="stats__text d-flex f-column">
+          <h2 class="h2">
+            Helping a local <br>
+            <span>business reinvent itself</span>
+          </h2>
+          <p class="body-3">We reached here with our hard work and dedication</p>
+        </div>
+
+        <ul class="stats__list d-flex">
+          <li class="stat d-flex a-center">
+            <img src="assets/images/icons/members.svg" alt="">
+            <div>
+              <p class="stat__value h4">2,245,341</p>
+              <p class="stat__label body-4">Members</p>
+            </div>
+          </li>
+          <li class="stat d-flex a-center">
+            <img src="assets/images/icons/clubs.svg" alt="">
+            <div>
+              <p class="stat__value h4">46,328</p>
+              <p class="stat__label body-4">Clubs</p>
+            </div>
+          </li>
+          <li class="stat d-flex a-center">
+            <img src="assets/images/icons/event booking.svg" alt="">
+            <div>
+              <p class="stat__value h4">828,867</p>
+              <p class="stat__label body-4">Event Bookings</p>
+            </div>
+          </li>
+          <li class="stat d-flex a-center">
+            <img src="assets/images/icons/payments.svg" alt="">
+            <div>
+              <p class="stat__value h4">1,926,436</p>
+              <p class="stat__label body-4">Payments</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FEATURE 2 -->
+    <section class="feature">
+      <div class="container feature__inner d-flex a-center">
+        <div class="feature__image">
+          <img src="assets/images/design.png" alt="Woman next to a large phone with a login form and a padlock">
+        </div>
+
+        <div class="feature__text d-flex f-column">
+          <h2 class="h2">How to design your site footer like we did</h2>
+          <p class="body-4">Donec a eros justo. Fusce egestas tristique ultrices. Nam tempor, augue nec tincidunt molestie, massa nunc varius arcu, at scelerisque elit erat a magna. Donec quis erat at libero ultrices mollis. In hac habitasse platea dictumst. Vivamus vehicula leo dui, at porta nisi facilisis finibus. In euismod augue vel nisl ultrices, non aliquet urna tincidunt. Integer in nisl eget nulla commodo faucibus efficitur quis massa. Praesent felis est, finibus et nisl ac, hendrerit vehicula nunc. Duis in nisl gravida.</p>
+          <a href="#learn-more" class="btn body-3">Learn More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIAL -->
+    <section class="testimonial" id="testimonial">
+      <div class="container testimonial__inner d-flex a-center">
+        <figure class="testimonial__image">
+          <img src="assets/images/tesla.png" alt="Tesla logo">
+        </figure>
+
+        <div class="testimonial__content d-flex f-column">
+          <blockquote class="testimonial__quote">
+            <p class="body-3">Maecenas dignissim justo eget nulla rutrum molestie. Maecenas lobortis sem dui, vel rutrum risus tincidunt ullamcorper. Proin eu enim metus. Vivamus sed libero ornare, tristique quam in, gravida enim. Nullam ut molestie arcu, at hendrerit elit. Morbi laoreet elit at ligula molestie, nec molestie mi blandit. Suspendisse cursus tellus sed augue ultrices, quis tristique nulla sodales. Suspendisse eget lorem eu turpis vestibulum pretium. Suspendisse potenti. Quisque malesuada enim sapien, vitae placerat ante feugiat eget. Quisque vulputate odio neque, eget efficitur libero condimentum id. Curabitur id nibh id sem dignissim finibus ac sit amet magna.</p>
+          </blockquote>
+
+          <div class="testimonial__author">
+            <p class="testimonial__name body-2">Tim Smith</p>
+            <p class="testimonial__role body-4">British Dragon Boat Racing Association</p>
+          </div>
+
+          <div class="testimonial__bottom d-flex f-space-between a-center">
+            <ul class="testimonial__logos d-flex a-center">
+              <li><img src="assets/images/icons/clients-1.svg" alt="Client logo 1"></li>
+              <li><img src="assets/images/icons/clients-2.svg" alt="Client logo 2"></li>
+              <li><img src="assets/images/icons/clients-3.svg" alt="Client logo 3"></li>
+              <li><img src="assets/images/icons/cliensts-4.svg" alt="Client logo 4"></li>
+              <li><img src="assets/images/icons/clients-5.svg" alt="Client logo 5"></li>
+              <li><img src="assets/images/icons/clients-6.svg" alt="Client logo 6"></li>
+            </ul>
+            <a href="#customers" class="testimonial__link body-3">Meet all customers &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOG -->
+    <section class="blog" id="blog">
+      <div class="container">
+        <h2 class="h3 section-title">Caring is the new marketing</h2>
+        <p class="section-subtitle body-3 blog__subtitle">The Nexcent blog is the best place to read about the latest membership insights, trends and more. See who's joining the community, read about how our community are increasing their membership income and lot's more.</p>
+
+        <div class="blog__cards d-flex f-space-between">
+          <article class="blog-card d-flex f-column">
+            <img src="assets/images/onerin.png" alt="Woman reading on a sofa wearing a beanie">
+            <div class="blog-card__body d-flex f-column a-center">
+              <h4 class="blog-card__title body-2">Creating Streamlined Safeguarding Processes with OneRen</h4>
+              <a href="#blog-1" class="blog-card__link body-2">Readmore &rarr;</a>
+            </div>
+          </article>
+
+          <article class="blog-card d-flex f-column">
+            <img src="assets/images/responsibles.png" alt="Hands typing on a laptop next to a cup of coffee">
+            <div class="blog-card__body d-flex f-column a-center">
+              <h4 class="blog-card__title body-2">What are your safeguarding responsibilities and how can you manage them?</h4>
+              <a href="#blog-2" class="blog-card__link body-2">Readmore &rarr;</a>
+            </div>
+          </article>
+
+          <article class="blog-card d-flex f-column">
+            <img src="assets/images/model-with-traithon.png" alt="Hands on a laptop on a desk with a plant">
+            <div class="blog-card__body d-flex f-column a-center">
+              <h4 class="blog-card__title body-2">Revamping the Membership Model with Triathlon Australia</h4>
+              <a href="#blog-3" class="blog-card__link body-2">Readmore &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CALL TO ACTION -->
+    <section class="cta">
+      <div class="container cta__inner d-flex f-column a-center">
+        <h2 class="h1 cta__title">Pellentesque suscipit fringilla libero eu.</h2>
+        <a href="#demo" class="btn body-3">Get a Demo &rarr;</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner d-flex f-space-between">
+
+      <div class="footer__brand d-flex f-column">
+        <a href="#home" class="logo">
+          <img src="assets/images/icons/white-logo.svg" alt="Nexcent logo">
+        </a>
+        <p class="footer__copy body-3">Copyright &copy; 2020 Nexcent ltd. <br> All rights reserved</p>
+
+        <ul class="socials d-flex">
+          <li><a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="socials__link d-flex f-center a-center"><img src="assets/images/icons/instagram.svg" alt="Instagram"></a></li>
+          <li><a href="https://dribbble.com" target="_blank" rel="noopener noreferrer" class="socials__link d-flex f-center a-center"><img src="assets/images/icons/ball.png" alt="Dribbble"></a></li>
+          <li><a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="socials__link d-flex f-center a-center"><img src="assets/images/icons/tweeter.png" alt="Twitter"></a></li>
+          <li><a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" class="socials__link d-flex f-center a-center"><img src="assets/images/icons/youtube.png" alt="YouTube"></a></li>
+        </ul>
+      </div>
+
+      <nav class="footer__col" aria-label="Company">
+        <h3 class="h4">Company</h3>
+        <ul class="footer__links d-flex f-column">
+          <li><a class="body-3" href="#about">About us</a></li>
+          <li><a class="body-3" href="#blog">Blog</a></li>
+          <li><a class="body-3" href="mailto:hello@nexcent.com">Contact us</a></li>
+          <li><a class="body-3" href="#pricing">Pricing</a></li>
+          <li><a class="body-3" href="#testimonial">Testimonials</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer__col" aria-label="Support">
+        <h3 class="h4">Support</h3>
+        <ul class="footer__links d-flex f-column">
+          <li><a class="body-3" href="#help">Help center</a></li>
+          <li><a class="body-3" href="#terms">Terms of service</a></li>
+          <li><a class="body-3" href="#legal">Legal</a></li>
+          <li><a class="body-3" href="#privacy">Privacy policy</a></li>
+          <li><a class="body-3" href="#status">Status</a></li>
+        </ul>
+      </nav>
+
+      <form class="footer__subscribe" action="#" method="post" autocomplete="on">
+        <h3 class="h4">Stay up to date</h3>
+        <div class="subscribe d-flex f-space-between a-center">
+          <input class="body-4" type="email" id="subscribe-email" name="email" placeholder="Your email address" required>
+          <button type="submit" aria-label="Subscribe">
+            <img src="assets/images/icons/send.png" alt="Send icon">
+          </button>
+        </div>
+      </form>
+
+    </div>
+  </footer>
+</body>
+</html>
